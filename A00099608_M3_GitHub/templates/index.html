@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PatchScope | Visual inspection</title>
+<link rel="stylesheet" href="/static/style.css"><script defer src="/static/inspect.js"></script></head>
+<body>
+<header><div class="bar"><div class="brand"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#6de6cc" stroke-width="3"><path d="M2 12V3H12 M22 3H32V12 M32 22V31H22 M12 31H2V22"/><circle cx="17" cy="17" r="6"/></svg>PatchScope</div><span class="status">Local CPU</span></div></header>
+<main>
+<div class="intro"><div><small>VISUAL QUALITY CONTROL</small><h1>Product inspection</h1></div><span class="model">Frozen PatchCore &nbsp; / &nbsp; ResNet-18</span></div>
+<div class="layout">
+<section><h2><i>01</i>Product image</h2>
+<fieldset><legend>Select the matching reference</legend><div class="choices">
+{% for c in ['bottle','capsule','hazelnut'] %}<label><input type="radio" name="category" value="{{ c }}" {% if loop.first %}checked{% endif %}><span>{{c|capitalize}}</span></label>{% endfor %}
+</div></fieldset>
+<input type="file" id="file" accept="image/png,image/jpeg" hidden>
+<button id="picker" type="button"><img hidden alt="Selected product" id="photo"><span id="prompt"><b>+</b> Choose or drop an image<br><em>PNG or JPEG · Up to 8 MB</em></span></button>
+<div class="caption"><span id="filename">No file selected</span><button id="clear" hidden>Remove</button></div>
+<button id="run" disabled>Inspect image <span>→</span></button>
+<div role="alert" id="error" hidden></div></section>
+<section aria-live="polite"><h2><i>02</i>Inspection result</h2>
+<div id="waiting"><svg width="80" height="80" viewBox="0 0 80 80" stroke="#789597" stroke-width="2.5" fill="none"><rect x="10" y="10" rx="14" width="60" height="60" stroke-dasharray="28 16"/><path d="M4 40H76" stroke="#009b86"/><circle cx="40" cy="40" r="13"/></svg><h3>Ready for inspection</h3><p>The selected product will be compared with normal examples from the same category.</p></div>
+<div id="results" hidden>
+<div class="decision"><strong id="label"></strong><span id="confidence"></span></div>
+<div id="readings"><div>Distance<b id="score"></b></div><div>Threshold<b id="threshold"></b></div><div>Normal tail<b id="tail"></b></div></div>
+<div class="map"><img id="heatmap" alt="Relative anomaly heatmap"><div><small>LOCALISATION</small><p>Warmer areas differ more from the reference patches.</p><div class="scale"></div><div class="ends"><span>Low</span><span>High</span></div><em>Scaled per image</em></div></div>
+<p class="note" id="uncertainty"></p>
+</div>
+<div class="notice"><b>Research prototype</b> · Flags visual differences for human review. Lighting, framing and product type can trigger false alarms.</div>
+</section></div>
+<footer>Images stay on this computer. &nbsp;·&nbsp; Compare one centred product at a time.</footer>
+</main></body></html>

@@ -1,0 +1,26 @@
+[
+  {
+    "category": "bottle",
+    "sha256": "5583e9b3bb977e77f1f680cc3138086bedd8ee8b5c567862fb65917c921fa291",
+    "score": 1.5645326375961304,
+    "decision": "Possible anomaly",
+    "p_proxy": 0.9696969696969697,
+    "tail": 0.0
+  },
+  {
+    "category": "capsule",
+    "sha256": "e7e35a140764c2049bf1c998ea31ffd4bfad597267cf3751035fd740b324dd2e",
+    "score": 2.1843552589416504,
+    "decision": "Possible anomaly",
+    "p_proxy": 0.9333333333333333,
+    "tail": 0.0
+  },
+  {
+    "category": "hazelnut",
+    "sha256": "33faab93b1704ad1609d5314c99c84affec37abec06ac75bd50460f277a76f7a",
+    "score": 1.461453914642334,
+    "decision": "Possible anomaly",
+    "p_proxy": 0.851063829787234,
+    "tail": 0.0
+  }
+]

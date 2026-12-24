@@ -1,0 +1,187 @@
+{
+  "cpu": "12th Gen Intel(R) Core(TM) i5-1235U",
+  "system": "Windows 10",
+  "python": "3.11.9",
+  "torch": "2.8.0+cpu",
+  "vision": "0.23.0+cpu",
+  "pillow": "11.3.0",
+  "threads": 3,
+  "laptop": false,
+  "date": "2026-12-25 00:52:26 +0530",
+  "config_hash": "6ef56638510f0c50123f091eec4e8187eeaaa2c30f05d89bc19d5c410db369dc",
+  "parity": [
+    {
+      "reference": {
+        "category": "bottle",
+        "sha256": "5583e9b3bb977e77f1f680cc3138086bedd8ee8b5c567862fb65917c921fa291",
+        "score": 1.5645326375961304,
+        "decision": "Possible anomaly",
+        "p_proxy": 0.9696969696969697,
+        "tail": 0.0
+      },
+      "app": {
+        "above_range": true,
+        "bin_size": 33,
+        "category": "bottle",
+        "confidence": 0.9696969696969697,
+        "correct": 32,
+        "decision": "Possible anomaly",
+        "flag": 1,
+        "ms": 186.38690002262592,
+        "p_proxy": 0.9696969696969697,
+        "score": 1.5645326375961304,
+        "tail": 0.0,
+        "threshold": 0.5193459987640381
+      },
+      "passed": true
+    },
+    {
+      "reference": {
+        "category": "capsule",
+        "sha256": "e7e35a140764c2049bf1c998ea31ffd4bfad597267cf3751035fd740b324dd2e",
+        "score": 2.1843552589416504,
+        "decision": "Possible anomaly",
+        "p_proxy": 0.9333333333333333,
+        "tail": 0.0
+      },
+      "app": {
+        "above_range": true,
+        "bin_size": 30,
+        "category": "capsule",
+        "confidence": 0.9333333333333333,
+        "correct": 28,
+        "decision": "Possible anomaly",
+        "flag": 1,
+        "ms": 26.375200017355382,
+        "p_proxy": 0.9333333333333333,
+        "score": 2.1843552589416504,
+        "tail": 0.0,
+        "threshold": 0.6230680346488953
+      },
+      "passed": true
+    },
+    {
+      "reference": {
+        "category": "hazelnut",
+        "sha256": "33faab93b1704ad1609d5314c99c84affec37abec06ac75bd50460f277a76f7a",
+        "score": 1.461453914642334,
+        "decision": "Possible anomaly",
+        "p_proxy": 0.851063829787234,
+        "tail": 0.0
+      },
+      "app": {
+        "above_range": true,
+        "bin_size": 47,
+        "category": "hazelnut",
+        "confidence": 0.851063829787234,
+        "correct": 40,
+        "decision": "Possible anomaly",
+        "flag": 1,
+        "ms": 31.114200013689697,
+        "p_proxy": 0.851063829787234,
+        "score": 1.4614542722702026,
+        "tail": 0.0,
+        "threshold": 0.8131157755851746
+      },
+      "passed": true
+    }
+  ],
+  "external": [
+    {
+      "above_range": true,
+      "bin_size": 33,
+      "category": "bottle",
+      "confidence": 0.9696969696969697,
+      "correct": 32,
+      "decision": "Possible anomaly",
+      "flag": 1,
+      "ms": 136.7145999101922,
+      "p_proxy": 0.9696969696969697,
+      "score": 1.5645326375961304,
+      "tail": 0.0,
+      "threshold": 0.5193459987640381,
+      "file": "bottle.jpg",
+      "sha256": "5583e9b3bb977e77f1f680cc3138086bedd8ee8b5c567862fb65917c921fa291"
+    },
+    {
+      "above_range": true,
+      "bin_size": 30,
+      "category": "capsule",
+      "confidence": 0.9333333333333333,
+      "correct": 28,
+      "decision": "Possible anomaly",
+      "flag": 1,
+      "ms": 31.08240000437945,
+      "p_proxy": 0.9333333333333333,
+      "score": 2.1843552589416504,
+      "tail": 0.0,
+      "threshold": 0.6230680346488953,
+      "file": "capsule.jpg",
+      "sha256": "e7e35a140764c2049bf1c998ea31ffd4bfad597267cf3751035fd740b324dd2e"
+    },
+    {
+      "above_range": true,
+      "bin_size": 47,
+      "category": "hazelnut",
+      "confidence": 0.851063829787234,
+      "correct": 40,
+      "decision": "Possible anomaly",
+      "flag": 1,
+      "ms": 27.107899892143905,
+      "p_proxy": 0.851063829787234,
+      "score": 1.4614542722702026,
+      "tail": 0.0,
+      "threshold": 0.8131157755851746,
+      "file": "hazelnut.jpg",
+      "sha256": "33faab93b1704ad1609d5314c99c84affec37abec06ac75bd50460f277a76f7a"
+    }
+  ],
+  "invalid": [
+    {
+      "file": "bad.txt",
+      "code": 400,
+      "message": "Unsupported file type. Choose a PNG or JPEG image."
+    },
+    {
+      "file": "bad.png",
+      "code": 400,
+      "message": "Cannot read this file. Upload a valid PNG or JPEG image."
+    },
+    {
+      "file": "empty.jpg",
+      "code": 400,
+      "message": "Choose a non-empty PNG or JPEG image."
+    },
+    {
+      "file": "big.png",
+      "code": 413,
+      "message": "The image exceeds 8 MB. Choose a smaller file."
+    },
+    {
+      "file": "unknown.jpg",
+      "code": 400,
+      "message": "Choose bottle, capsule or hazelnut."
+    }
+  ],
+  "reference_set": "public photos",
+  "times": [
+    29.115199926309288,
+    24.841199978254735,
+    24.045999976806343,
+    24.307999992743134,
+    24.116500047966838,
+    24.914899957366288,
+    22.992299986071885,
+    22.92070002295077,
+    22.92630006559193,
+    22.10709999781102,
+    24.78450001217425,
+    22.790299961343408,
+    22.87450002040714,
+    23.905500071123242,
+    22.91149995289743
+  ],
+  "single_ms": 29.115199926309288,
+  "median_ms": 23.905500071123242,
+  "mean_ms": 23.970299997987848
+}
